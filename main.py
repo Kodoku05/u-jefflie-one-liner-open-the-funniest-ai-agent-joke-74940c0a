@@ -1,3 +1,4 @@
+# One line, one joke: the agent 'fixes' the outage by deleting the CEO's account.
 import os
 from pathlib import Path
 
